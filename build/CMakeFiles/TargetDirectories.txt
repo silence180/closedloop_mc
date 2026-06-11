@@ -1,0 +1,3 @@
+/home/kanna-inc5837/closedloop_mc/build/CMakeFiles/bldc_sim.dir
+/home/kanna-inc5837/closedloop_mc/build/CMakeFiles/edit_cache.dir
+/home/kanna-inc5837/closedloop_mc/build/CMakeFiles/rebuild_cache.dir

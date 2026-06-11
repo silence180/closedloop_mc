@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/bldc_sim.dir/main.cpp.o CMakeFiles/bldc_sim.dir/MotorControl.cpp.o -o bldc_sim 

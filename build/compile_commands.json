@@ -1,0 +1,14 @@
+[
+{
+  "directory": "/home/kanna-inc5837/closedloop_mc/build",
+  "command": "/usr/bin/g++ -g -std=gnu++20 -o CMakeFiles/bldc_sim.dir/main.cpp.o -c /home/kanna-inc5837/closedloop_mc/main.cpp",
+  "file": "/home/kanna-inc5837/closedloop_mc/main.cpp",
+  "output": "CMakeFiles/bldc_sim.dir/main.cpp.o"
+},
+{
+  "directory": "/home/kanna-inc5837/closedloop_mc/build",
+  "command": "/usr/bin/g++ -g -std=gnu++20 -o CMakeFiles/bldc_sim.dir/MotorControl.cpp.o -c /home/kanna-inc5837/closedloop_mc/MotorControl.cpp",
+  "file": "/home/kanna-inc5837/closedloop_mc/MotorControl.cpp",
+  "output": "CMakeFiles/bldc_sim.dir/MotorControl.cpp.o"
+}
+]
